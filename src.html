@@ -57,6 +57,23 @@ button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 .go{width:calc(var(--u)*4.2);height:calc(var(--u)*4.2);border-radius:50%;background:var(--red);display:grid;place-items:center;transition:transform .15s}
 .lv:hover .go{transform:translateX(4px)}
 .go:before{content:"";width:46%;height:46%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 12h17M13 5l7 7-7 7' fill='none' stroke='%23fff7e8' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+/* 小圖放大、放大鏡 */
+.slot{cursor:zoom-in}.slot:hover{border-color:var(--red)}
+#zoom{position:absolute;inset:0;z-index:9;display:grid;place-items:center;background:rgba(40,14,10,.38)}#zoom[hidden]{display:none}
+.zc{position:relative;width:min(calc(var(--u)*36),86vw);background:var(--paper);border-radius:calc(var(--u)*1.4);box-shadow:inset 0 0 0 calc(var(--u)*.14) var(--red),inset 0 0 0 calc(var(--u)*.4) var(--paper),inset 0 0 0 calc(var(--u)*.48) var(--gold),0 calc(var(--u)*.8) calc(var(--u)*2.4) rgba(40,14,10,.5);padding:max(calc(var(--u)*2),18px);text-align:center;animation:zin .22s ease-out}
+@keyframes zin{from{opacity:0;transform:scale(.9)}}
+.zc img{display:block;margin:0 auto;height:min(calc(var(--u)*30),52vh);height:min(calc(var(--u)*30),52dvh);max-width:100%;object-fit:contain;filter:drop-shadow(0 6px 5px rgba(60,30,20,.3))}
+.zc b{display:block;font-family:var(--serif);font-weight:900;font-size:max(calc(var(--u)*2.2),19px);color:var(--red);margin-top:.5em}
+.zc span{display:block;font-weight:700;font-size:max(calc(var(--u)*1.4),14px);color:var(--mute);line-height:1.5;margin-top:.2em}
+#bMag.act{background:var(--teal);border-color:var(--teal);color:#fff7e8}
+#bMag:before{content:"";display:inline-block;width:1em;height:1em;margin-right:.3em;vertical-align:-.14em;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='10' cy='10' r='6.5' fill='none' stroke='%23000' stroke-width='2.6'/%3E%3Cpath d='M15 15l6 6' stroke='%23000' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='10' cy='10' r='6.5' fill='none' stroke='%23000' stroke-width='2.6'/%3E%3Cpath d='M15 15l6 6' stroke='%23000' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat}
+#lens{position:absolute;z-index:6800;width:max(22%,150px);aspect-ratio:1;border-radius:50%;overflow:hidden;translate:-50% -50%;pointer-events:none;display:none;background:#e9dccb;box-shadow:0 0 0 3px #fff7e8,0 0 0 6px var(--red),0 0 0 8px var(--gold),0 8px 22px rgba(40,14,10,.55)}
+#lens.on{display:block}
+#lens:after{content:"";position:absolute;left:50%;top:50%;width:10px;height:10px;margin:-5px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1.5px rgba(40,14,10,.6)}
+#lz{position:absolute;left:0;top:0;transform-origin:0 0}
+#lz>img.bg{position:absolute;inset:0;width:100%;height:100%}
+.sprc{position:absolute;inset:0}.sprc img{position:absolute;transform-origin:50% 100%}.sprc img.fl{transform:scaleX(-1)}
+#scene.mag{cursor:none;touch-action:none}
 /* 找一找 */
 #play{grid-template-rows:auto minmax(0,1fr);background:#2c120e;place-items:center}
 #bar{z-index:5;display:flex;align-items:center;gap:calc(var(--u)*.6);padding:calc(var(--u)*.45) calc(var(--u)*.9);background:rgba(251,247,238,.94);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);border-radius:calc(var(--u)*1.1);box-shadow:inset 0 0 0 calc(var(--u)*.14) var(--red),inset 0 0 0 calc(var(--u)*.34) rgba(251,247,238,.9),inset 0 0 0 calc(var(--u)*.42) var(--gold)}
@@ -110,6 +127,7 @@ button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
  #slots{order:5;width:100%;flex-wrap:wrap;overflow:visible;gap:6px 5px;padding:5px 2px 0}
  .slot{height:38px}.slot img{width:25px}.slot.x2{height:40px}.slot.x2 img{width:30px}
  #bar{position:relative}#bar .btn{padding:0 10px}
+ #lens{width:168px}.zc{width:80vw;padding:22px 18px}.zc img{height:42vh;height:42dvh}
  #slots:after{content:"";flex-basis:100%;order:8;height:0}.slot.x2{order:9}
  #meta{position:absolute;right:10px;bottom:9px;margin:0;font-size:12.5px;line-height:1.35}
  #wrap{overflow-x:auto;overflow-y:hidden;display:block;place-items:start;-webkit-overflow-scrolling:touch;container-type:size}
@@ -150,7 +168,7 @@ button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
   <h1>年貨大街<b>找小羊</b></h1>
   <p class="lead">過年前的街上人擠人，圍著紅圍巾的小羊們也來辦年貨。<br>牠們躲在哪裡？大家一起找找看。</p>
   <span class="pill">怎麼玩</span>
-  <ol><li><b>1</b>小羊都圍紅圍巾、穿深藍外套、有金色小角</li><li><b>2</b>每一張藏了好幾隻，找到就點一下</li><li><b>3</b>找不到按「提示」，範圍會一次比一次小</li></ol>
+  <ol><li><b>1</b>小羊都圍紅圍巾、穿深藍外套、有金色小角</li><li><b>2</b>每一張藏了好幾隻，找到就點一下</li><li><b>3</b>找不到可以開「放大鏡」，或按「提示」縮小範圍</li></ol>
  </div>
  <div id="art">
   <svg class="deco" viewBox="0 0 600 520" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
@@ -177,15 +195,17 @@ button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
   <div id="slots"></div>
   <span class="sp"></span>
   <span id="meta"></span>
+  <button class="btn" id="bMag" aria-pressed="false">放大鏡</button>
   <button class="btn" id="bHint">提示</button>
   <button class="btn txt" id="bAns">看答案</button>
   <button class="btn pri" id="bNext">換一張</button>
  </div>
  <div id="wrap">
-  <div id="scene"><img class="bg" alt="年節街景"><div id="spr"></div><svg id="ov" viewBox="0 0 1600 900" preserveAspectRatio="none"></svg></div>
+  <div id="scene"><img class="bg" alt="年節街景"><div id="spr"></div><svg id="ov" viewBox="0 0 1600 900" preserveAspectRatio="none"></svg><div id="lens"><div id="lz"></div></div></div>
  </div>
  <div id="swipe">左右滑動，看整條街</div>
  <div id="toast"></div>
+ <div id="zoom" hidden><div class="zc"><img alt=""><b></b><span></span><button class="x" id="zX" aria-label="關閉"></button></div></div>
  <div id="done" hidden><div class="sun"><img alt=""></div><div><h3></h3><p class="st"></p><p class="q"></p></div><div class="acts"><button class="btn pri" id="bNext2">下一張</button><button class="btn teal" id="bUp"></button></div><button class="x" id="bX" aria-label="關閉"></button></div>
 </section>
 <script>
@@ -246,8 +266,8 @@ function draw(){
   im.style.cssText=`left:${(it.x-it.w/2)/W*100}%;top:${(it.y-it.h)/H*100}%;width:${it.w/W*100}%;z-index:${Math.round(it.y)}`;it.el=im;box.appendChild(im)}
  const s=$('#slots');s.textContent='';
  const c=document.createElement('div');c.className='cnt';c.id='cnt';s.appendChild(c);
- targets.forEach(t=>{const d=document.createElement('div');d.className='slot'+(t.main?'':' x2');d.innerHTML=t.main?`<img src="${t.sp.f}" alt="小羊">`:`<img src="${t.sp.f}" alt=""><span><small>加碼</small>${t.sp.name}</span>`;t.slot=d;s.appendChild(d)});count();
- const sn=$('#scene');$('#scene .bg').src=SC.bg;sn.classList.toggle('night',!!SC.night);sn.classList.remove('in');void sn.offsetWidth;sn.classList.add('in');
+ targets.forEach(t=>{const d=document.createElement('div');d.className='slot'+(t.main?'':' x2');d.innerHTML=t.main?`<img src="${t.sp.f}" alt="小羊">`:`<img src="${t.sp.f}" alt=""><span><small>加碼</small>${t.sp.name}</span>`;d.tabIndex=0;d.setAttribute('role','button');d.title='點一下放大看';d.onclick=()=>zoom(t);d.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();zoom(t)}};t.slot=d;s.appendChild(d)});count();
+ const sn=$('#scene');$('#scene .bg').src=SC.bg;sn.classList.toggle('night',!!SC.night);sn.classList.remove('in');void sn.offsetWidth;sn.classList.add('in');lensSync();
 }
 function el(n,a,p){const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);(p||$('#ov')).appendChild(e);return e}
 function ring(t,cls){const g=el('g',{class:'new'}),a={cx:t.x,cy:t.y-t.h/2,rx:Math.max(t.w*.72,56),ry:Math.max(t.h*.62,70),pathLength:1};
@@ -279,7 +299,7 @@ function found(t,auto){
  if(t.main&&left){if(!auto){beep(1);plus(t,`${sheepAll()-left} / ${sheepAll()}`);toast(left===1?'只剩最後一隻了！':`找到了！還有 ${left} 隻小羊`,2000)}}
  else if(t.main)finish(t,auto);
  else if(!auto){beep(1);plus(t,'加碼！');toast('加碼也找到了，眼力真好！',2200)}
- $('#bHint').disabled=$('#bAns').disabled=!cur();
+ $('#bHint').disabled=$('#bAns').disabled=!cur();lensSync();
 }
 function finish(t,auto){
  over=Math.max(1,Math.floor((Date.now()-t0)/1000));meta();toast('全部找到了！',1500);const n=sheepAll(),star=peek?1:hints?2:3;
@@ -309,16 +329,35 @@ function start(l){
  clearInterval(tick);tick=setInterval(()=>{if(!over)meta()},1000);meta();
  toast(`${SC.name}：找出 ${sheepAll()} 隻圍紅圍巾的小羊`,2600);
 }
+// 小圖放大
+function zoom(t){const z=$('#zoom'),n=targets.filter(a=>a.main).indexOf(t)+1;z.querySelector('img').src=t.sp.f;z.querySelector('img').alt=t.sp.name;
+ z.querySelector('b').textContent=t.main?`第 ${n} 隻小羊`:`加碼：${t.sp.name}`;
+ z.querySelector('span').textContent=t.found?'這一位已經找到了':t.main?'紅圍巾、深藍外套、金色小角，記住這個姿勢再去找':'記住衣服和手上的東西再去找';z.hidden=false;last=Date.now()}
+$('#zoom').onclick=e=>{if(e.target.id==='zoom'||e.target.id==='zX')$('#zoom').hidden=true};
+// 放大鏡
+let mag=false;const ZM=2.2;
+function lensSync(){const z=$('#lz');z.textContent='';if(!mag)return;const b=$('#scene .bg').cloneNode();const s=$('#spr').cloneNode(true);s.removeAttribute('id');s.className='sprc';z.append(b,s)}
+function lensAt(e){if(!mag)return;const b=$('#scene').getBoundingClientRect(),L=$('#lens'),x=e.clientX-b.left,y=e.clientY-b.top;
+ if(x<0||y<0||x>b.width||y>b.height){L.classList.remove('on');return}
+ L.classList.add('on');const r=L.clientWidth/2,touch=e.pointerType==='touch',z=$('#lz');
+ if(touch){const w=$('#wrap'),wb=w.getBoundingClientRect();if(e.clientX>wb.right-36)w.scrollLeft+=14;else if(e.clientX<wb.left+36)w.scrollLeft-=14}
+ L.style.left=x+'px';L.style.top=(touch?Math.max(r,y-r*1.3):y)+'px';
+ z.style.width=b.width+'px';z.style.height=b.height+'px';z.style.transform=`translate(${r-x*ZM}px,${r-y*ZM}px) scale(${ZM})`}
+function setMag(on){mag=on;const b=$('#bMag');b.classList.toggle('act',on);b.setAttribute('aria-pressed',on);$('#scene').classList.toggle('mag',on);$('#lens').classList.remove('on');lensSync();
+ if(on){$('#swipe').style.opacity=0;toast(matchMedia('(pointer:coarse)').matches?'放大鏡開了：手指按著拖，拖到邊邊會捲動':'放大鏡開了：移到哪裡就放大哪裡',2800)}else toast('放大鏡關了')}
+$('#bMag').onclick=()=>setMag(!mag);
+$('#scene').addEventListener('pointermove',lensAt);$('#scene').addEventListener('pointerdown',lensAt);
+$('#scene').addEventListener('pointerleave',e=>{if(e.pointerType!=='touch')$('#lens').classList.remove('on')});
 $('#bHint').onclick=showHint;
 $('#bAns').onclick=()=>{const t=cur();if(t){found(t,true);pan(t)}};
 $('#bNext').onclick=$('#bNext2').onclick=()=>start(lv);
 $('#bUp').onclick=()=>start(Math.min(2,lv+1));
 $('#bX').onclick=()=>$('#done').hidden=true;
 $('#bHome').onclick=()=>{clearInterval(tick);$('#play').classList.remove('on');$('#home').classList.add('on')};
-addEventListener('keydown',e=>{if(!$('#play').classList.contains('on'))return;const k=e.key.toLowerCase();if(k==='h')showHint();else if(k==='n'||(k==='enter'&&over))start(lv)});
+addEventListener('keydown',e=>{if(!$('#play').classList.contains('on'))return;const k=e.key.toLowerCase();if(k==='escape')$('#zoom').hidden=true;else if(k==='m')setMag(!mag);else if(k==='h')showHint();else if(k==='n'||(k==='enter'&&over))start(lv)});
 // 首頁
 (function(){const a=$('#art'),g=id=>D.sprites.find(s=>s.id===id)||by('sheep')[0];$('#face').src=g('a1').f;
  [[g('f5'),53,97,62,'hero'],[g('a3'),83,98,36,''],[g('f1'),24,99,36,'']].forEach(([p,x,b,h,c])=>{const im=new Image();im.src=p.f;im.className=c;im.alt='圍紅圍巾的小羊';im.style.cssText=`height:${h}%;left:${x}%;top:${b-h}%;translate:-50% 0`;a.appendChild(im)});
  LV.forEach((L,i)=>{const b=document.createElement('button');b.className='lv';b.innerHTML=`<span class="num">${L.sheep}<small>隻</small></span><span><strong>${L.name}</strong><span class="d">${L.desc}</span></span><i class="go"></i>`;b.onclick=()=>start(i);$('#lvs').appendChild(b)})})();
-window.__t={get items(){return items},get targets(){return targets},start};
+window.__t={get items(){return items},get targets(){return targets},start,zoom,setMag};
 </script></body></html>
