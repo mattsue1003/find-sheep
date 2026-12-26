@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>年貨大街找小羊</title>
-<meta name="claude:search" content="年貨大街找小羊是一個找一找遊戲教案：在熱鬧的年節街景插畫裡，找出每一隻圍紅圍巾的小羊。有年貨大街、廟口、花市、夜晚老街四個場景輪流出現，初級、中級、高級三種難度與三段提示，全部找到會給星星和一題過年的聊天題。米白底、朱紅宋體標題、紅日與青綠海浪、大大的 2027 賀年卡風，類似隱藏人物找找看的玩法。">
-<meta name="description" content="羊年應景的找一找教案：在熱鬧的年貨大街裡找出每一隻圍紅圍巾的小羊，四個場景、三級難度、三段提示。">
+<meta name="claude:search" content="年貨大街找小羊是一個找一找遊戲教案：在熱鬧的年節街景插畫裡，找出每一隻圍紅圍巾的小羊。有年貨大街、廟口、花市、夜晚老街八個場景輪流出現，初級、中級、高級三種難度與三段提示，全部找到會給星星和一題過年的聊天題。米白底、朱紅宋體標題、紅日與青綠海浪、大大的 2027 賀年卡風，類似隱藏人物找找看的玩法。">
+<meta name="description" content="羊年應景的找一找教案：在熱鬧的年貨大街裡找出每一隻圍紅圍巾的小羊，八個場景、三級難度、三段提示。">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+TC:wght@500;700;900&family=Jost:wght@300;400&display=swap" rel="stylesheet">
 <style>
@@ -107,8 +107,11 @@ button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 /* 直式手機 */
 @media (max-aspect-ratio:1/1){
  #bar{width:100%;border-radius:0;box-shadow:inset 0 -2px 0 var(--red);flex-wrap:wrap;gap:6px;padding:6px 8px 8px}
- #slots{order:5;width:100%;overflow-x:auto;gap:5px;padding:5px 2px 0}
- #meta b{display:inline}
+ #slots{order:5;width:100%;flex-wrap:wrap;overflow:visible;gap:6px 5px;padding:5px 2px 0}
+ .slot{height:38px}.slot img{width:25px}.slot.x2{height:40px}.slot.x2 img{width:30px}
+ #bar{position:relative}#bar .btn{padding:0 10px}
+ #slots:after{content:"";flex-basis:100%;order:8;height:0}.slot.x2{order:9}
+ #meta{position:absolute;right:10px;bottom:9px;margin:0;font-size:12.5px;line-height:1.35}
  #wrap{overflow-x:auto;overflow-y:hidden;display:block;place-items:start;-webkit-overflow-scrolling:touch;container-type:size}
  #scene{height:100cqh;width:calc(100cqh*16/9);aspect-ratio:auto}
  #swipe{display:block!important}
@@ -164,7 +167,7 @@ button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
   </svg>
  </div>
  <div id="foot">
-  <div class="cap">選一個難度開始<em>四個場景輪流出現</em></div>
+  <div class="cap">選一個難度開始<em>八個場景輪流出現</em></div>
   <div id="lvs"></div>
  </div>
 </section>

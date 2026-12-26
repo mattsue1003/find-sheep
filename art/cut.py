@@ -73,7 +73,7 @@ for k, names in S.items():
                 w, h = save(recolor(rgb, ms[i], hue), ms[i], id + tag)
                 meta.append(dict(id=id + tag, f=f'img/{id}{tag}.webp', w=w, h=h, name=cn, kind='fake', k=kf, star=0))
         print(id, nm, w, h)
-for nm, Y0 in (('bg', 56), ('bg2', 80), ('bg3', 80), ('bg4', 80)):
+for nm, Y0 in (('bg', 56),) + tuple(('bg%d' % i, 80) for i in range(2, 9)):
     if os.path.exists(nm + '.png') and not (ONLY and os.path.exists(OUT + nm + '.webp')):
         Image.open(nm + '.png').convert('RGB').crop((0, Y0, 1536, Y0 + 864)).resize((1600, 900), Image.LANCZOS).save(OUT + nm + '.webp', quality=84, method=4)
 json.dump(meta, open('sprites.json', 'w'), ensure_ascii=False, indent=0)
