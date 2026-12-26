@@ -1,0 +1,5 @@
+art/*.png
+art/log*.txt
+art/check.jpg
+.DS_Store
+__pycache__/

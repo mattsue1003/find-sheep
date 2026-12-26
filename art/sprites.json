@@ -1,0 +1,552 @@
+[
+{
+"id": "a1",
+"f": "img/a1.webp",
+"w": 310,
+"h": 423,
+"name": "小羊",
+"kind": "sheep",
+"k": 0.64,
+"star": 0
+},
+{
+"id": "a1b",
+"f": "img/a1b.webp",
+"w": 310,
+"h": 423,
+"name": "圍藍圍巾的小羊",
+"kind": "fake",
+"k": 0.64,
+"star": 0
+},
+{
+"id": "a2",
+"f": "img/a2.webp",
+"w": 321,
+"h": 425,
+"name": "小羊",
+"kind": "sheep",
+"k": 0.64,
+"star": 0
+},
+{
+"id": "a2p",
+"f": "img/a2p.webp",
+"w": 321,
+"h": 425,
+"name": "圍紫圍巾的小羊",
+"kind": "fake",
+"k": 0.64,
+"star": 0
+},
+{
+"id": "a3",
+"f": "img/a3.webp",
+"w": 324,
+"h": 430,
+"name": "小羊",
+"kind": "sheep",
+"k": 0.64,
+"star": 0
+},
+{
+"id": "a3b",
+"f": "img/a3b.webp",
+"w": 324,
+"h": 430,
+"name": "圍藍圍巾的小羊",
+"kind": "fake",
+"k": 0.64,
+"star": 0
+},
+{
+"id": "a4",
+"f": "img/a4.webp",
+"w": 297,
+"h": 435,
+"name": "小羊",
+"kind": "sheep",
+"k": 0.64,
+"star": 0
+},
+{
+"id": "a4p",
+"f": "img/a4p.webp",
+"w": 297,
+"h": 435,
+"name": "圍紫圍巾的小羊",
+"kind": "fake",
+"k": 0.64,
+"star": 0
+},
+{
+"id": "a5",
+"f": "img/a5.webp",
+"w": 353,
+"h": 380,
+"name": "小白狗",
+"kind": "decoy",
+"k": 0.44,
+"star": 0
+},
+{
+"id": "a6",
+"f": "img/a6.webp",
+"w": 322,
+"h": 359,
+"name": "白貓",
+"kind": "decoy",
+"k": 0.38,
+"star": 0
+},
+{
+"id": "a7",
+"f": "img/a7.webp",
+"w": 266,
+"h": 460,
+"name": "戴白毛帽的小男孩",
+"kind": "decoy",
+"k": 0.68,
+"star": 0
+},
+{
+"id": "a8",
+"f": "img/a8.webp",
+"w": 373,
+"h": 460,
+"name": "抱兔子玩偶的小女孩",
+"kind": "decoy",
+"k": 0.66,
+"star": 0
+},
+{
+"id": "b1",
+"f": "img/b1.webp",
+"w": 304,
+"h": 455,
+"name": "提菜籃的阿嬤",
+"kind": "person",
+"k": 0.92,
+"star": 0
+},
+{
+"id": "b2",
+"f": "img/b2.webp",
+"w": 275,
+"h": 460,
+"name": "提茄芷袋的阿公",
+"kind": "person",
+"k": 0.96,
+"star": 1
+},
+{
+"id": "b3",
+"f": "img/b3.webp",
+"w": 443,
+"h": 460,
+"name": "牽女兒的媽媽",
+"kind": "person",
+"k": 1,
+"star": 0
+},
+{
+"id": "b4",
+"f": "img/b4.webp",
+"w": 280,
+"h": 460,
+"name": "抱橘子箱的大哥哥",
+"kind": "person",
+"k": 1,
+"star": 1
+},
+{
+"id": "b5",
+"f": "img/b5.webp",
+"w": 296,
+"h": 460,
+"name": "拿糖葫蘆的小男孩",
+"kind": "person",
+"k": 0.68,
+"star": 1
+},
+{
+"id": "b6",
+"f": "img/b6.webp",
+"w": 389,
+"h": 458,
+"name": "拿風車的小女孩",
+"kind": "person",
+"k": 0.66,
+"star": 1
+},
+{
+"id": "b7",
+"f": "img/b7.webp",
+"w": 266,
+"h": 460,
+"name": "拄拐杖的阿公",
+"kind": "person",
+"k": 0.94,
+"star": 1
+},
+{
+"id": "b8",
+"f": "img/b8.webp",
+"w": 349,
+"h": 460,
+"name": "推菜籃車的阿嬤",
+"kind": "person",
+"k": 0.9,
+"star": 1
+},
+{
+"id": "c1",
+"f": "img/c1.webp",
+"w": 253,
+"h": 460,
+"name": "肩上坐著兒子的爸爸",
+"kind": "person",
+"k": 1.3,
+"star": 1
+},
+{
+"id": "c2",
+"f": "img/c2.webp",
+"w": 313,
+"h": 454,
+"name": "財神爺",
+"kind": "person",
+"k": 1.05,
+"star": 1
+},
+{
+"id": "c3",
+"f": "img/c3.webp",
+"w": 422,
+"h": 460,
+"name": "舞獅",
+"kind": "person",
+"k": 1,
+"star": 1
+},
+{
+"id": "c4",
+"f": "img/c4.webp",
+"w": 294,
+"h": 460,
+"name": "拍照的背包客",
+"kind": "person",
+"k": 1,
+"star": 1
+},
+{
+"id": "c5",
+"f": "img/c5.webp",
+"w": 398,
+"h": 460,
+"name": "坐輪椅的阿嬤和孫女",
+"kind": "person",
+"k": 1,
+"star": 1
+},
+{
+"id": "c6",
+"f": "img/c6.webp",
+"w": 235,
+"h": 460,
+"name": "拿掃把的志工",
+"kind": "person",
+"k": 1,
+"star": 0
+},
+{
+"id": "c7",
+"f": "img/c7.webp",
+"w": 315,
+"h": 460,
+"name": "吃香腸的大叔",
+"kind": "person",
+"k": 1,
+"star": 1
+},
+{
+"id": "c8",
+"f": "img/c8.webp",
+"w": 300,
+"h": 460,
+"name": "抱年貨的小姐",
+"kind": "person",
+"k": 0.98,
+"star": 0
+},
+{
+"id": "d1",
+"f": "img/d1.webp",
+"w": 298,
+"h": 418,
+"name": "提燈籠的小男孩",
+"kind": "person",
+"k": 0.68,
+"star": 1
+},
+{
+"id": "d2",
+"f": "img/d2.webp",
+"w": 381,
+"h": 450,
+"name": "牽手的情侶",
+"kind": "person",
+"k": 1,
+"star": 0
+},
+{
+"id": "d3",
+"f": "img/d3.webp",
+"w": 341,
+"h": 460,
+"name": "推嬰兒車的爸爸",
+"kind": "person",
+"k": 1,
+"star": 1
+},
+{
+"id": "d4",
+"f": "img/d4.webp",
+"w": 361,
+"h": 446,
+"name": "寫春聯的老先生",
+"kind": "person",
+"k": 0.8,
+"star": 1
+},
+{
+"id": "d5",
+"f": "img/d5.webp",
+"w": 289,
+"h": 460,
+"name": "賣菜的阿姨",
+"kind": "person",
+"k": 0.95,
+"star": 0
+},
+{
+"id": "d6",
+"f": "img/d6.webp",
+"w": 263,
+"h": 460,
+"name": "外送員",
+"kind": "person",
+"k": 1,
+"star": 1
+},
+{
+"id": "d7",
+"f": "img/d7.webp",
+"w": 427,
+"h": 460,
+"name": "遛柴犬的小姐",
+"kind": "person",
+"k": 0.98,
+"star": 1
+},
+{
+"id": "d8",
+"f": "img/d8.webp",
+"w": 313,
+"h": 460,
+"name": "吹哨子的指揮員",
+"kind": "person",
+"k": 1,
+"star": 0
+},
+{
+"id": "f1",
+"f": "img/f1.webp",
+"w": 364,
+"h": 446,
+"name": "小羊",
+"kind": "sheep",
+"k": 0.64,
+"star": 0
+},
+{
+"id": "f2",
+"f": "img/f2.webp",
+"w": 301,
+"h": 438,
+"name": "小羊",
+"kind": "sheep",
+"k": 0.64,
+"star": 0
+},
+{
+"id": "f3",
+"f": "img/f3.webp",
+"w": 336,
+"h": 434,
+"name": "小羊",
+"kind": "sheep",
+"k": 0.64,
+"star": 0
+},
+{
+"id": "f4",
+"f": "img/f4.webp",
+"w": 348,
+"h": 416,
+"name": "小羊",
+"kind": "sheep",
+"k": 0.47,
+"star": 0
+},
+{
+"id": "f4p",
+"f": "img/f4p.webp",
+"w": 348,
+"h": 416,
+"name": "圍紫圍巾的小羊",
+"kind": "fake",
+"k": 0.47,
+"star": 0
+},
+{
+"id": "f5",
+"f": "img/f5.webp",
+"w": 327,
+"h": 432,
+"name": "小羊",
+"kind": "sheep",
+"k": 0.66,
+"star": 0
+},
+{
+"id": "f5b",
+"f": "img/f5b.webp",
+"w": 327,
+"h": 432,
+"name": "圍藍圍巾的小羊",
+"kind": "fake",
+"k": 0.66,
+"star": 0
+},
+{
+"id": "f6",
+"f": "img/f6.webp",
+"w": 274,
+"h": 451,
+"name": "小羊",
+"kind": "sheep",
+"k": 0.66,
+"star": 0
+},
+{
+"id": "f6p",
+"f": "img/f6p.webp",
+"w": 274,
+"h": 451,
+"name": "圍紫圍巾的小羊",
+"kind": "fake",
+"k": 0.66,
+"star": 0
+},
+{
+"id": "f7",
+"f": "img/f7.webp",
+"w": 305,
+"h": 448,
+"name": "小羊",
+"kind": "sheep",
+"k": 0.64,
+"star": 0
+},
+{
+"id": "f8",
+"f": "img/f8.webp",
+"w": 316,
+"h": 414,
+"name": "小羊",
+"kind": "sheep",
+"k": 0.5,
+"star": 0
+},
+{
+"id": "e1",
+"f": "img/e1.webp",
+"w": 350,
+"h": 397,
+"name": "橘子箱",
+"kind": "prop",
+"k": 0.7,
+"star": 0
+},
+{
+"id": "e2",
+"f": "img/e2.webp",
+"w": 357,
+"h": 460,
+"name": "金桔盆栽",
+"kind": "prop",
+"k": 0.85,
+"star": 0
+},
+{
+"id": "e3",
+"f": "img/e3.webp",
+"w": 347,
+"h": 460,
+"name": "燈籠架",
+"kind": "prop",
+"k": 1.15,
+"star": 0
+},
+{
+"id": "e4",
+"f": "img/e4.webp",
+"w": 407,
+"h": 402,
+"name": "糖葫蘆車",
+"kind": "prop",
+"k": 1.05,
+"star": 0
+},
+{
+"id": "e5",
+"f": "img/e5.webp",
+"w": 372,
+"h": 405,
+"name": "春聯小桌",
+"kind": "prop",
+"k": 0.62,
+"star": 0
+},
+{
+"id": "e6",
+"f": "img/e6.webp",
+"w": 316,
+"h": 460,
+"name": "蒸籠攤",
+"kind": "prop",
+"k": 0.8,
+"star": 0
+},
+{
+"id": "e7",
+"f": "img/e7.webp",
+"w": 390,
+"h": 443,
+"name": "臘肉架",
+"kind": "prop",
+"k": 1.05,
+"star": 0
+},
+{
+"id": "e8",
+"f": "img/e8.webp",
+"w": 432,
+"h": 435,
+"name": "糖果桶",
+"kind": "prop",
+"k": 0.6,
+"star": 0
+}
+]
